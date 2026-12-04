@@ -24,7 +24,7 @@ Flight Frame shows the nearest aircraft with its airline, flight number, route, 
 | **Tools** (`tools/`) | One-command installer for Mac/Linux (`install.sh`) and Windows (`install.ps1`), and `make_map.py` to make the radar map for any location. |
 
 <p align="center">
-  <img src="docs/img/phone-home.png" width="23%"> <img src="docs/img/phone-display.png" width="23%"> <img src="docs/img/phone-schedule.png" width="23%"> <img src="docs/img/phone-frame.png" width="23%">
+  <img src="docs/img/phone-track.png" width="19%"> <img src="docs/img/phone-home.png" width="19%"> <img src="docs/img/phone-display.png" width="19%"> <img src="docs/img/phone-schedule.png" width="19%"> <img src="docs/img/phone-frame.png" width="19%">
 </p>
 
 ## What you need

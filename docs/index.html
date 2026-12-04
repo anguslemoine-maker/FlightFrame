@@ -43,9 +43,9 @@ h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1px;margin:0 0 12px}
 .ico{width:40px;height:40px;border-radius:11px;background:rgba(255,178,56,.12);display:flex;align-items:center;justify-content:center}
 .ico svg{width:22px;height:22px;stroke:var(--acc)}
 .themes img{width:100%;border-radius:14px;border:1px solid var(--line)}
-.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.phones{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .phones img{width:100%;border-radius:26px;border:6px solid #1a212c}
-@media(max-width:760px){.phones{grid-template-columns:repeat(2,1fr)} nav a:not(.gh){display:none}}
+@media(max-width:760px){.phones{grid-template-columns:repeat(2,1fr)} .phones img:first-child{grid-column:span 2;max-width:50%;margin:0 auto} nav a:not(.gh){display:none}}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 .split img{width:100%;border-radius:18px;border:1px solid var(--line)}
@@ -103,9 +103,10 @@ footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--faint);f
 
 <section id="phone"><div class="wrap">
   <h2>A phone app, built into the frame</h2>
-  <p class="sub">Open the frame's address on your phone and add it to your home screen. No app store, no account — it only works on your own wifi, with an optional PIN.</p>
-  <div class="phones"><img src="img/phone-home.png" alt="Home: screen on/off, brightness, live view"><img src="img/phone-display.png" alt="Display settings: themes and units"><img src="img/phone-schedule.png" alt="Schedule and night dimming"><img src="img/phone-frame.png" alt="Frame status"></div>
+  <p class="sub">Open the frame's address on your phone and add it to your home screen. No app store, no account. It works on your own wifi, and away from home through a private, encrypted link only you have.</p>
+  <div class="phones"><img src="img/phone-track.png" alt="Track: follow any flight worldwide on the frame"><img src="img/phone-home.png" alt="Home: screen on/off, brightness, live view"><img src="img/phone-display.png" alt="Display settings: themes and units"><img src="img/phone-schedule.png" alt="Schedule and night dimming"><img src="img/phone-frame.png" alt="Frame status"></div>
   <div class="grid" style="margin-top:26px">
+    <div class="card"><h3>Track</h3><p>Type any flight number to send it to the frame and follow it on a globe until it lands. Recent flights are one tap away.</p></div>
     <div class="card"><h3>Control</h3><p>Screen on/off, brightness, reload, a live view of what the frame shows, and the flights overhead right now.</p></div>
     <div class="card"><h3>Customise</h3><p>Theme, accent, units, clock, orientation, which panels to show, how many flights, which plane to feature, range and altitude filters.</p></div>
     <div class="card"><h3>Schedule</h3><p>Screen on/off times per weekday and night dimming. Turning it off from the phone sticks until the next scheduled change.</p></div>
