@@ -5,8 +5,10 @@
 Flight Frame shows the nearest aircraft with its airline, flight number, route, a drawing of the actual aircraft type, altitude, speed and distance, plus a radar map of everything around you. From the phone app you can also send any flight in the world to the frame and follow it on a globe until it lands. When the sky is empty it shows the time, weather, a rain chart, sunrise/sunset and the next space-station pass. You control it all from a phone app.
 
 <p align="center">
-  <img src="docs/img/display-landscape.png" width="78%" alt="Flight Frame in landscape">
+  <img src="docs/img/display-hero.png" width="90%" alt="Flight Frame screens: flights overhead and a flight tracked on a globe">
 </p>
+
+<p align="center"><sub>Real screens from the author's frame. The photo-style liveries are a personal image pack, not included in the download.</sub></p>
 
 <p align="center">
   <img src="docs/img/themes.png" width="100%" alt="Six themes">
